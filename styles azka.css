@@ -1,0 +1,12 @@
+body{
+background-color: violet;
+}
+h2{
+display: inline-block;
+padding: 18px 35px;
+background-color: aqua;
+color: red;
+text-decoration: nome;
+border-radius:5px ;
+margin-top: 15px;
+}
